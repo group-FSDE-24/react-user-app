@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  width: 100%;
+}
+
+header{
+  padding: 20px;
+  background-color: black;
+}
+
+header h1{
+  color: white;
+}
+
+footer{
+  padding: 20px;
+  background-color: black;
+}
+
+footer h1{
+  color: white;
+}
+
